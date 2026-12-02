@@ -1,10 +1,10 @@
 {
-  "id": "./",
+  "id": "/facturacion-verneto/",
   "name": "Facturación VernetO",
   "short_name": "Facturación",
   "description": "Estados de cuenta y datos para facturar del Lic. Vernet.",
-  "start_url": "./?app=1",
-  "scope": "./",
+  "start_url": "/facturacion-verneto/?app=1",
+  "scope": "/facturacion-verneto/",
   "display": "standalone",
   "background_color": "#000000",
   "theme_color": "#000000",
